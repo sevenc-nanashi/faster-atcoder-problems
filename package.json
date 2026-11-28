@@ -1,14 +1,11 @@
 {
   "name": "faster-atcoder-problems",
-  "version": "1.0.0",
-  "description": "",
-  "keywords": [],
-  "license": "ISC",
-  "author": "",
+  "version": "0.0.0",
+  "description": "Make AtCoder Problems' table much faster.",
+  "license": "MIT",
+  "author": "Nanashi. <sevenc7c.com>",
   "type": "module",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "prepare": "vp config"
   },
   "devDependencies": {
