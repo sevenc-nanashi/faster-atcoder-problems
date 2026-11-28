@@ -1,6 +1,0 @@
-[tools]
-aube = { version = "latest", workflow = [
-  "release-plz.yml@refs/heads/main",
-  "release.yml@refs/heads/main",
-] }
-node = "latest"

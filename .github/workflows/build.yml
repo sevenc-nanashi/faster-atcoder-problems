@@ -18,11 +18,11 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Setup mise
-        uses: jdx/mise-action@v5
+        uses: voidzero-dev/setup-vp@v1
 
       - name: Install dependencies
         run: |
-          aube install
+          vp install
 
       - name: Update package.json
         run: |
@@ -30,7 +30,7 @@ jobs:
 
       - name: Build
         run: |
-          aube run build
+          vp build
           cp dist/faster-atcoder-problems.user.js /tmp/faster-atcoder-problems.user.js
 
       - name: Commit
